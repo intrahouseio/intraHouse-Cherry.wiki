@@ -134,9 +134,8 @@
  >  "data": [{"id":"1", "name":"One"}, {"id":"2", "name":"Two"},...] // Список для выбора для type:"droplist"
  > }
     
-   
-Для плагинов работы с оборудованием манифест содержит описание каналов.
 
+[Манифест плагинов для работы с оборудованием](https://github.com/intrahouseio/intraHouse-Cherry/wiki/Hardware-plugins-manifest) содержит информацию для работы с каналами.
 
 
 ## Механизмы IPC <a name="pic"></a>
