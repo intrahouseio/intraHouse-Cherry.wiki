@@ -88,8 +88,10 @@
 
   Заполняется массив chpattern, который определяет, как редактировать каналы
 
-  "chpattern": [
-    {
+
+
+   "chpattern": [
+     {
       "name": "desc",
       "note": "Тип порта",
       "type": "droplist",
@@ -100,38 +102,38 @@
         {"id":"AO", "name":"AO - Analog Output (PWM)"},
         {"id":"Meter", "name":"Meter - (IN)"}
       ]
-    },
- 
-    {
+     },
+     {
       "name": "reqsek",
       "note": "Период опроса(сек), 0-не опрашивать",
       "type": "number"
-    },
-
-    {
+     },
+     {
       "name": "req",
       "note": "Строка запроса состояния",
       "type": "string",
       "visible":"data.reqsek>0"
-    },
-
-    {
+     },
+     {
         "name": "weight",
         "note": "Вес импульса счетчика",
         "type": "string",
         "visible":"data.desc==\"Meter\""
-      }
-  ]
+     }
+   ]
 
    И дается образец канала, который используется при добавлении новой строки
 
-  "chdefault": {
-     "chan": "0",
-     "desc": "DI",
-     "reqsek": 0,
-     "req": "/%pwd%/?pt=%adr%&cmd=get",
-     "weight":1
-  },
+
+
+    "chdefault": {
+       "chan": "0",
+      "desc": "DI",
+      "reqsek": 0,
+      "req": "/%pwd%/?pt=%adr%&cmd=get",
+      "weight":1
+    }
+
 
    Примеры: MegaD, универсальные плагины (MQTT, HTTP-клиент)
 
