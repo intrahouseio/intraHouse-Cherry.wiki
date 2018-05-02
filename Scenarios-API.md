@@ -11,10 +11,13 @@
      
  4. [Таймеры ](#timer)
      * [Команда startTimer ](#startTimer)
+
      * [Команда stopTimer ] (#stopTimer)
+
      * [Команда addTimer ] (#addTimer)
     
 5. [Слушатели событий ](#listener)
+
      * [Команда addlistener ] (#addlistener)
      * [Команда removelistener ] (#removelistener)
 
