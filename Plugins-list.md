@@ -1,11 +1,11 @@
- * [E-Mail](#) - Сервисный плагин для отправки сообщений по электронной почте (E-Mail).
- * [SMS](#) - Сервисный плагин для отправки SMS сообщений
- * [Sensors Emulator](#) - Сервисный плагин для эмуляции работы датчиков.
- * [KernelChip Jerome](#) - Плагин для подключения Ethernet модуля Jerome.
- * [KernelChip Laurent-2](#) - Плагин для подключения  многофункционального сетевого модуля Laurent-2.
- * [MegaD](#) - Плагин для связи с контроллерами MegaD.
- * [Raspberry Pi GPIO](#) - Плагин для управления дискретными входами/выходами Raspberry Pi.
- * [Raspberry Pi 1-Wire](#) - Плагин для подключения датчиков температуры DS18B20 к Raspberry Pi.
- * [Wago TCP IP](#) - Плагин для подключения контроллеров Wago по протоколу TCP IP.
- * [Xiaomi MiHome](#) - Плагин для подключения оборудования Xiaomi MiHome.
+ * [E-Mail](https://intrahouse.ru/product/plugin-services-ihemail/) - Сервисный плагин для отправки сообщений по электронной почте (E-Mail).
+ * [SMS](https://intrahouse.ru/product/plugin-services-ihsms/) - Сервисный плагин для отправки SMS сообщений
+ * [Sensors Emulator](https://intrahouse.ru/product/plugin-sensors-emulator/) - Сервисный плагин для эмуляции работы датчиков.
+ * [KernelChip Jerome](https://intrahouse.ru/product/plugin-kernelchip-jerome/) - Плагин для подключения Ethernet модуля Jerome.
+ * [KernelChip Laurent-2](https://intrahouse.ru/product/plugin-kernelchip-laurent_ru/) - Плагин для подключения  многофункционального сетевого модуля Laurent-2.
+ * [MegaD](https://intrahouse.ru/product/plugin-megad/) - Плагин для связи с контроллерами MegaD.
+ * [Raspberry Pi GPIO](https://intrahouse.ru/product/plugin-raspberry-gpio/) - Плагин для управления дискретными входами/выходами Raspberry Pi.
+ * [Raspberry Pi 1-Wire](https://intrahouse.ru/product/plugin-raspberry-pi-1wire/) - Плагин для подключения датчиков температуры DS18B20 к Raspberry Pi.
+ * [Wago TCP IP](https://intrahouse.ru/product/plugin-wago-tcp_ru/) - Плагин для подключения контроллеров Wago по протоколу TCP IP.
+ * [Xiaomi MiHome](https://intrahouse.ru/product/plugin-xiaomi_ru/) - Плагин для подключения оборудования Xiaomi MiHome.
  * [P2P](#) - Плагин предназначен для соединения с сервером intraHouse без выделенного IP адреса
