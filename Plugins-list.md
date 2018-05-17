@@ -10,4 +10,4 @@
  * [Xiaomi MiHome](https://intrahouse.ru/product/plugin-xiaomi_ru/) - Плагин для подключения оборудования Xiaomi MiHome.
  * [P2P](https://github.com/intrahouseio/intraHouse-Cherry/wiki/Plugin-P2P) - Плагин предназначен для соединения с сервером intraHouse без выделенного IP адреса
  * [Ping](https://github.com/intrahouseio/intraHouse-Cherry/wiki/Plugin-Ping) - 
-Плагин Ping предназначен для мониторинга сетевых устройств.
+Плагин предназначен для мониторинга сетевых устройств.
