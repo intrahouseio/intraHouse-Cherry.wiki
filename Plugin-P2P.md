@@ -4,7 +4,7 @@
 ### Описание
 Плагин позволяет подключиться к серверу за NAT или находясь в сетях мобильного интернета (3G, 4G). Подключение происходит по технологии [P2P](https://intrahouse.ru/product/plugin-p2p/) (peer-to-peer), что позволяет достичь максимальный скорости и быстродействия между сервером и клиентом.  
 
-### Ключ P2P
+### Ключ (License key)
 Чтобы получить ключ [P2P](https://intrahouse.ru/product/plugin-p2p/) необходимо перейти по ссылке [https://intrahouse.ru/product/plugin-p2p/](https://intrahouse.ru/product/plugin-p2p/). Выполните все необходимые действия для получения ключа [P2P](https://intrahouse.ru/product/plugin-p2p/).  
 Ключ [P2P](https://intrahouse.ru/product/plugin-p2p/) высылается на электронную почту.
 
