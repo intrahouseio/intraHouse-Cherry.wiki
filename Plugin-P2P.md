@@ -6,10 +6,15 @@
 
 ### Настройка плагина
 Двойным кликом на строке плагина открыть окно свойств плагина.
-![](https://intrahouse.ru/wp-content/uploads/2018/01/Снимок-экрана-от-2018-05-15-15-48-49.png)
+![](https://intrahouse.ru/wp-content/uploads/2018/05/ihsampleset1610.png)
 
 На вкладке Параметры заполнить следующие поля:
 
 1. License key — ввести ключ, полученный от плагина [P2P](https://intrahouse.ru/product/plugin-p2p/).
+
+Нажать кнопку Сохранить.
+
+Нажать кнопку вызова Дополнительного меню и выбрать пункт «Запустить плагин»:
+![](https://intrahouse.ru/wp-content/uploads/2018/05/ihsampleset1620.png)
 
 ### Подключение P2P
