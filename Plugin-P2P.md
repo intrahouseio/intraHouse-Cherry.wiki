@@ -19,8 +19,10 @@
 
 ### Подключение
 Для подключения по P2P необходимо перейти по ссылки [http://intrahouse.io:49800](http://intrahouse.io:49800/)
-![](https://intrahouse.ru/wp-content/uploads/2018/05/ihsampleset1631.png)
+![](https://intrahouse.ru/wp-content/uploads/2018/05/ihsampleset1632.png)
+
 На вкладке Параметры заполнить следующие поля:
-2. Ввести ключ, полученный от плагина [P2P](https://intrahouse.ru/product/plugin-p2p/).
-3. Remember key — автозаполнение ключа при обновление страницы.
-4. Use project manager — Использовать [Project Manager](https://intrahouse.ru/project-manager/)
+
+1. License key —  ввести ключ, полученный от плагина [P2P](https://intrahouse.ru/product/plugin-p2p/).
+2. Remember key — автозаполнение ключа при обновление страницы.
+3. Use project manager — Использовать [Project Manager](https://intrahouse.ru/project-manager/)
