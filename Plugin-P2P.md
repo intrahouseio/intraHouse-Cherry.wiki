@@ -16,8 +16,8 @@
 **Ни в коем случае не сообщайте никому и ни при каких обстоятельствах полученный по электронной почте ключ** [P2P](https://intrahouse.ru/product/plugin-p2p/).
 
 ### Загрузка
-*[plugin-p2p-arm](https://intrahouse.ru/download/9236/)
-*[plugin-p2p-x64](https://intrahouse.ru/download/9236/)
+* [plugin-p2p-arm](https://intrahouse.ru/download/9236/)
+* [plugin-p2p-x64](https://intrahouse.ru/download/9236/)
   
 ***
  
