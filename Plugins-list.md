@@ -1,1 +1,11 @@
-тест
+ * [E-Mail](#)
+ * [SMS](#)
+ * [KernelChip Jerome](#)
+ * [KernelChip Laurent-2](#)
+ * [MegaD](#)
+ * [Raspberry Pi GPIO](#)
+ * [Raspberry Pi 1-Wire](#)
+ * [Sensors Emulator](#)
+ * [Wago TCP IP](#)
+ * [Xiaomi MiHome](#)
+ * [P2P](#)
