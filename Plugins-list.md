@@ -2,8 +2,8 @@
  * [SMS](#)
  * [KernelChip Jerome](#) - Плагин для подключения Ethernet модуля Jerome
  * [KernelChip Laurent-2](#) - Плагин для подключения  многофункционального сетевого модуля Laurent-2
- * [MegaD](#)
- * [Raspberry Pi GPIO](#)
+ * [MegaD](#) - Плагин для связи с контроллерами MegaD
+ * [Raspberry Pi GPIO](#) - Плагин для управления дискретными входами/выходами Raspberry Pi.
  * [Raspberry Pi 1-Wire](#)
  * [Sensors Emulator](#)
  * [Wago TCP IP](#)
