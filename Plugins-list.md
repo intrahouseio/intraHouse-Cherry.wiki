@@ -1,4 +1,4 @@
- * [E-Mail](#)
+ * [E-Mail](#) - Сервисный плагин для отправки сообщений по электронной почте (E-Mail)
  * [SMS](#)
  * [KernelChip Jerome](#)
  * [KernelChip Laurent-2](#)
