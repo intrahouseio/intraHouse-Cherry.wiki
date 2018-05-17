@@ -12,5 +12,4 @@
 
 1. License key — ввести ключ, полученный от плагина [P2P](https://intrahouse.ru/product/plugin-p2p/).
 
-
-### Настройка каналов
+### Подключение P2P
