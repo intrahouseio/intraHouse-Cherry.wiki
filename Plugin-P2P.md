@@ -10,8 +10,7 @@
 Ключ [P2P](https://intrahouse.ru/product/plugin-p2p/) высылается на электронную почту.
 
 ### Безопасность
-Для достижения безопасности необходимо произвести перегенерацию учетных данных от стандартных.  
-([Project Manager](https://intrahouse.ru/project-manager/) -> Доступ -> Учетные записи)  
+Для достижения безопасности необходимо произвести перегенерацию учетных данных от стандартных ([Project Manager](https://intrahouse.ru/project-manager/) -> Доступ -> Учетные записи).  
 
 Ключ [P2P](https://intrahouse.ru/product/plugin-p2p/) — является уникальным идентификатором для установки подключения с удаленным сервером [intraHouse](https://intrahouse.ru/).
 
