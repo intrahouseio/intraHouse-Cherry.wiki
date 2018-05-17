@@ -17,4 +17,9 @@
 Нажать кнопку вызова Дополнительного меню и выбрать пункт «Запустить плагин»:
 ![](https://intrahouse.ru/wp-content/uploads/2018/05/ihsampleset1620.png)
 
-### Подключение P2P
+### Подключение
+Для подключения по P2P проделайте следующие шаги:
+1. Перейти по ссылки [http://intrahouse.io:49800](http://intrahouse.io:49800/)
+2. Ввести ключ, полученный от плагина [P2P](https://intrahouse.ru/product/plugin-p2p/).
+3. Remember key — автозаполнение ключа при обновление страницы.
+4. Use project manager — Использовать [Project Manager](https://intrahouse.ru/project-manager/)
