@@ -14,6 +14,9 @@
 Ключ [P2P](https://intrahouse.ru/product/plugin-p2p/) — является уникальным идентификатором для установки подключения с удаленным сервером [intraHouse](https://intrahouse.ru/).
 
 **Ни в коем случае не сообщайте никому и ни при каких обстоятельствах полученный по электронной почте ключ** [P2P](https://intrahouse.ru/product/plugin-p2p/).
+
+### Ссылки
+https://intrahouse.ru/product/plugin-p2p/
   
 ***
  
