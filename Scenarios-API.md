@@ -162,6 +162,16 @@
 
     this.stopTimer(<имя таймера>);
 
+Используется, только если надо прервать (сбросить) запущенный таймер.
+
+При завершении сценария командой exit запущенные таймеры сбрасывать не нужно, они удаляются автоматически.  
+
+#### Команда addTimer <a name="addTimer"></a>
+
+ Создает, но пока не запускает таймер. Таймер остается в состоянии "off". 
+ Используется, если таймер будет использоваться в условном выражении до выполнения команды startTimer
+
+
  Пример освещения по движению: включить свет по движению и выключить через x сек после прекращения движения. Но если движение возобновилось, то свет выключаться не должен
 
     const lamp = Device("ActorD", "Светильник"); 
@@ -172,46 +182,46 @@
       return (motion.dval && !lamp.dval);  
      },
     
-    start() {
+     start() {
          this.addTimer("T1"); // Таймер нужно объявить, т к он участвует в функции onMotion
          this.do(lamp, "on");
        
         // следим за датчиком движения и светильником
         this.addListener(motion, "onMotion");
         this.addListener(lamp, "onLamp");
-    },
+     },
     
-    onMotion() {
+     onMotion() {
        // Если движение прекратилось - взводим таймер
-      if (!motion.dval && this.timer.T1 == "off")  {
-        this.startTimer("T1", 30, "turnOff");
-      }  
+       if (!motion.dval && this.timer.T1 == "off")  {
+         this.startTimer("T1", 30, "turnOff");
+       }  
         
        // Если движение возобновилось - сбрасываем таймер
-      if (motion.dval && this.timer.T1 == 'on')  {
-        this.stopTimer('T1');
-      }  
-    },
+       if (motion.dval && this.timer.T1 == 'on')  {
+         this.stopTimer('T1');
+       }  
+     },
     
      onLamp() {
-      // Светильник выключили - выходим
+       // Светильник кто-то выключил - выходим
        if (!lamp.dval) this.exit();
      },
  
-    // отключаем и выходим
-    turnOff() {
-      this.do(lamp, "off");
-      this.exit();
-    }
+     turnOff() {
+        // отключаем и выходим
+        this.do(lamp, "off");
+        this.exit();
+      }
     };
-
-   
-
-  
-
-#### Команда addTimer <a name="addTimer"></a>
 
 
 ### 4. Слушатели событий  <a name="listener"></a>
+
+#### Команда addlistener <a name="addlistener"></a> 
+
+#### Команда removelistener <a name="removelistener"></a> 
+
+  
 
 ### 5. Завершение сценария  <a name="end"></a>
