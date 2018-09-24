@@ -8,6 +8,6 @@
  * [Raspberry Pi 1-Wire](https://intrahouse.ru/product/plugin-raspberry-pi-1wire/) - Плагин для подключения датчиков температуры DS18B20 к Raspberry Pi.
  * [Wago TCP IP](https://intrahouse.ru/product/plugin-wago-tcp_ru/) - Плагин для подключения контроллеров Wago по протоколу TCP IP.
  * [Xiaomi MiHome](https://intrahouse.ru/product/plugin-xiaomi_ru/) - Плагин для подключения оборудования Xiaomi MiHome.
- * [P2P](https://github.com/intrahouseio/intraHouse-Cherry/wiki/Plugin-P2P) - Плагин предназначен для соединения с сервером intraHouse без выделенного IP адреса
- * [Ping](https://github.com/intrahouseio/intraHouse-Cherry/wiki/Plugin-Ping) - 
+ * [P2P](https://intrahouse.ru/product/plugin-p2p/) - Плагин предназначен для соединения с сервером intraHouse без выделенного IP адреса
+ * [Ping](https://intrahouse.ru/product/plugin-ping/) - 
 Плагин предназначен для мониторинга сетевых устройств.
