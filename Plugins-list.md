@@ -11,3 +11,5 @@
  * [P2P](https://intrahouse.ru/product/plugin-p2p/) - Плагин предназначен для соединения с сервером intraHouse без выделенного IP адреса
  * [Ping](https://intrahouse.ru/product/plugin-ping/) - 
 Плагин предназначен для мониторинга сетевых устройств.
+ * [MQTT](https://intrahouse.ru/product/plugin-mqtt//) - 
+Плагин MQTT предназначен для работы с оборудованием по протоколу MQTT.
