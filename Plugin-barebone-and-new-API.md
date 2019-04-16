@@ -146,7 +146,7 @@
 
         plugin.channels.onChange(data => {
             plugin.log("CHANNELS onUpdate event. data=" + util.inspect(data));
-            // Можно можно обработать изменение или перезапросить все каналы
+            // Здесь можно обработать изменение или перезапросить все каналы
         });
 
 ***
