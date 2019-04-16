@@ -1,0 +1,1 @@
+## Plugin barebone and new API
