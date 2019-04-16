@@ -182,12 +182,14 @@
   Передает text для логирования на сервер, если level меньше или равен plugin.loglevel
   По умолчанию plugin.loglevel =1
   
-  Всегда логируется
-  > this.plugin("Plugin has started", 0);
-  > this.plugin("Plugin has started");
+  > Пример - сообщения всегда логируются
 
-  Только если plugin.loglevel равен 2
-  > this.plugin("Send command", 2);
+        this.plugin("Plugin has started", 0);
+        this.plugin("Plugin has started");
+
+  > Логируются, только если plugin.loglevel равен 2
+
+        this.plugin("Send command", 2);
 
 ### .exit(errcode, text) -  завершение работы плагина
   * errcode - число - опционально. Код ошибки, 0 в случае нормального завершения
