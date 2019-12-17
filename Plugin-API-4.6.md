@@ -433,7 +433,3 @@ function addRecord(result) {
   });
 
 ---
-
-
-
- 
